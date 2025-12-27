@@ -1,0 +1,102 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ChillValley"
+             x:Class="ChillValley.InventarioControl"
+			 Width="400" Height="300"
+			 Background="#A68B79">
+
+	<Grid>
+
+		<Grid ColumnDefinitions="1*"
+			  RowDefinitions="0.7*, 1*, 1*, 1*, 1*, 1*, 1*"
+			  Margin="0,0,0,0"
+			  VerticalAlignment=""
+			  Background="#EAD8C9">
+
+			<Image Source="avares://ChillValley/Assets/SelectSeed.png"
+				   Grid.Row="0"
+				   VerticalAlignment="Bottom"
+				   Grid.Column="1" Width="" Height=""/>
+			
+			<Button  Grid.Row="2"
+					 Grid.Column="1"
+					 Click="UsarTomate"
+					 HorizontalAlignment="Center"
+					 VerticalAlignment="Center">
+				
+				<UniformGrid  Rows="1" Columns="3"
+							  Margin="0, 0, 0, 0"
+							  HorizontalAlignment="Center"
+							  VerticalAlignment="Center">
+
+					<Image Source="avares://ChillValley/Assets/tomate_semilla_rareza_1.png" Width="" Height=""/>
+					<Image x:Name="imgTomateSlot1" Source="avares://ChillValley/Assets/cero.png" Width="25" Height=""/>
+					<Image x:Name="imgTomateSlot2" Source="avares://ChillValley/Assets/cero.png" Width="25" Height=""/>
+
+				</UniformGrid>
+			</Button>
+
+
+			<Button  Grid.Row="3"
+					 Grid.Column="1"
+					 Click="UsarZanahoria"
+					 HorizontalAlignment="Center"
+					 VerticalAlignment="Center">
+
+				<UniformGrid  Rows="1" Columns="3"
+							  Margin="0, 0, 0, 0"
+							  Grid.Row="2"
+							  Grid.Column="1"
+							  HorizontalAlignment=""
+							  VerticalAlignment="Stretch">
+
+					<Image Source="avares://ChillValley/Assets/zanahoria_semilla_rareza_1.png" Width="" Height=""/>
+					<Image x:Name="imgZanahoriaSlot1" Source="avares://ChillValley/Assets/cero.png" Width="25" Height=""/>
+					<Image x:Name="imgZanahoriaSlot2" Source="avares://ChillValley/Assets/cero.png" Width="25" Height=""/>
+
+				</UniformGrid>
+
+			</Button>
+
+
+			<Button  Grid.Row="4"
+					 Grid.Column="1"
+					 Click="UsarLechuga"
+					 HorizontalAlignment="Center"
+					 VerticalAlignment="Center">
+
+				<UniformGrid  Rows="1" Columns="3"
+							  Margin="0, 0, 0, 0"
+							  Grid.Row="2"
+							  Grid.Column="1"
+							  HorizontalAlignment=""
+							  VerticalAlignment="Stretch">
+
+					<Image Source="avares://ChillValley/Assets/lechuga_semilla_rareza_1.png" Width="" Height=""/>
+					<Image x:Name="imgLechugaSlot1" Source="avares://ChillValley/Assets/cero.png" Width="25" Height=""/>
+					<Image x:Name="imgLechugaSlot2" Source="avares://ChillValley/Assets/cero.png" Width="25" Height=""/>
+
+				</UniformGrid>
+
+			</Button>
+
+			<Button Name="bAtras"
+								Grid.Column="1"
+								Grid.Row="6"
+								Click="Volver"
+								Background="Transparent"
+								HorizontalAlignment="Center"
+								Margin="0,0,0,0">
+
+				<!--Imagen del botón-->
+				<Image Source="avares://ChillValley/Assets/back.png" Width="200" Height=""/>
+
+			</Button>
+
+
+		</Grid>
+
+
+	</Grid>
+	
+</UserControl>

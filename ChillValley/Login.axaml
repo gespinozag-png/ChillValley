@@ -1,0 +1,37 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ChillValley"
+             x:Class="ChillValley.Login"
+             Background="#EAD8C9">
+	<Grid>
+		
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto" />
+			<RowDefinition Height="*" />
+		</Grid.RowDefinitions>
+
+		<Image Source="avares://ChillValley/Assets/logojuego.png"
+               Width="500" Height="500"
+               Margin="0,10,0,0"
+               Grid.Row="0" HorizontalAlignment="Center" />
+
+		<ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Grid.Row="1">
+			<StackPanel HorizontalAlignment="Center" Margin="0">
+				<TextBlock Text="Ingresa tus datos"
+                           FontSize="20"
+                           FontWeight="Bold"
+                           TextAlignment="Center"
+                           Margin="0,0,0,20" />
+
+				<TextBox x:Name="tbNombre" Watermark="Nombre" Width="300" Margin="0,0,0,10" />
+				<TextBox x:Name="tbApellido" Watermark="Apellido" Width="300" Margin="0,0,0,10" />
+				<CalendarDatePicker x:Name="cpFechaNacimiento" Width="300" Margin="0,0,0,20" />
+
+				<Button Content="Guardar" Click="Btn_Guardar" Width="150" HorizontalAlignment="Center" />
+			</StackPanel>
+		</ScrollViewer>
+
+		<local:GameScreen x:Name="Gameplay" IsVisible="False" ZIndex="1" Background="#EAD8C9"/>
+		
+	</Grid>
+</UserControl>

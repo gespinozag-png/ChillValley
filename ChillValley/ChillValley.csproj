@@ -1,0 +1,187 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Assets\agua.png" />
+    <None Remove="Assets\Back.jpg" />
+    <None Remove="Assets\back.png" />
+    <None Remove="Assets\bordecultivos.jpg" />
+    <None Remove="Assets\cero.png" />
+    <None Remove="Assets\cultivo1.jpg" />
+    <None Remove="Assets\dia1.jpg" />
+    <None Remove="Assets\dia10.jpg" />
+    <None Remove="Assets\dia11.jpg" />
+    <None Remove="Assets\dia12.jpg" />
+    <None Remove="Assets\dia13.jpg" />
+    <None Remove="Assets\dia14.jpg" />
+    <None Remove="Assets\dia15.jpg" />
+    <None Remove="Assets\dia16.jpg" />
+    <None Remove="Assets\dia17.jpg" />
+    <None Remove="Assets\dia18.jpg" />
+    <None Remove="Assets\dia19.jpg" />
+    <None Remove="Assets\dia2.jpg" />
+    <None Remove="Assets\dia20.jpg" />
+    <None Remove="Assets\dia3.jpg" />
+    <None Remove="Assets\dia4.jpg" />
+    <None Remove="Assets\dia5.jpg" />
+    <None Remove="Assets\dia6.jpg" />
+    <None Remove="Assets\dia7.jpg" />
+    <None Remove="Assets\dia8.jpg" />
+    <None Remove="Assets\dia9.jpg" />
+    <None Remove="Assets\eight.png" />
+    <None Remove="Assets\five.png" />
+    <None Remove="Assets\fondo.jpg" />
+    <None Remove="Assets\four.png" />
+    <None Remove="Assets\iniciar_juego.png" />
+    <None Remove="Assets\lechuga.png" />
+    <None Remove="Assets\lechuga_semilla_rareza_1.png" />
+    <None Remove="Assets\logojuego.jpg" />
+    <None Remove="Assets\logojuego.png" />
+    <None Remove="Assets\logo_tienda.png" />
+    <None Remove="Assets\moneda.png" />
+    <None Remove="Assets\nextday.jpg" />
+    <None Remove="Assets\nextday.png" />
+    <None Remove="Assets\nine.png" />
+    <None Remove="Assets\one.png" />
+    <None Remove="Assets\records.png" />
+    <None Remove="Assets\reload.png" />
+    <None Remove="Assets\SelectSeed.png" />
+    <None Remove="Assets\semillalechuga.jpg" />
+    <None Remove="Assets\semillatomate.jpg" />
+    <None Remove="Assets\semillazanahoria.jpg" />
+    <None Remove="Assets\semilla_lechugas.png" />
+    <None Remove="Assets\semilla_tomates.png" />
+    <None Remove="Assets\semilla_zanahorias.png" />
+    <None Remove="Assets\seven.png" />
+    <None Remove="Assets\six.png" />
+    <None Remove="Assets\texto_agua.png" />
+    <None Remove="Assets\texto_lechuga.png" />
+    <None Remove="Assets\texto_tomate.png" />
+    <None Remove="Assets\texto_zanahoria.png" />
+    <None Remove="Assets\three.png" />
+    <None Remove="Assets\tienda.jpg" />
+    <None Remove="Assets\tienda.png" />
+    <None Remove="Assets\tomate.png" />
+    <None Remove="Assets\tomate_semilla.png" />
+    <None Remove="Assets\tomate_semilla_rareza_1.png" />
+    <None Remove="Assets\two.png" />
+    <None Remove="Assets\water.png" />
+    <None Remove="Assets\zanahoria.png" />
+    <None Remove="Assets\zanahoria_semilla_rareza_1.png" />
+    <None Remove="GameScreen.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="Assets\agua.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.2.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.2.1" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.2.1" />
+    <!--Condition below is needed to remove Avalonia.Diagnostics package from build output in Release configuration.-->
+    <PackageReference Include="Avalonia.Diagnostics" Version="11.2.1">
+      <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+      <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+    </PackageReference>
+    <AvaloniaXaml Include="GameScreen.xaml" />
+	  <AvaloniaXaml Include="TiendaControl.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\back.jpg" />
+    <AvaloniaResource Include="Assets\back.png" />
+    <AvaloniaResource Include="Assets\bordecultivos.jpg" />
+    <AvaloniaResource Include="Assets\cero.png" />
+    <AvaloniaResource Include="Assets\cultivo1.jpg" />
+    <AvaloniaResource Include="Assets\dia1.jpg" />
+    <AvaloniaResource Include="Assets\dia10.jpg" />
+    <AvaloniaResource Include="Assets\dia11.jpg" />
+    <AvaloniaResource Include="Assets\dia12.jpg" />
+    <AvaloniaResource Include="Assets\dia13.jpg" />
+    <AvaloniaResource Include="Assets\dia14.jpg" />
+    <AvaloniaResource Include="Assets\dia15.jpg" />
+    <AvaloniaResource Include="Assets\dia16.jpg" />
+    <AvaloniaResource Include="Assets\dia17.jpg" />
+    <AvaloniaResource Include="Assets\dia18.jpg" />
+    <AvaloniaResource Include="Assets\dia19.jpg" />
+    <AvaloniaResource Include="Assets\dia2.jpg" />
+    <AvaloniaResource Include="Assets\dia20.jpg" />
+    <AvaloniaResource Include="Assets\dia3.jpg" />
+    <AvaloniaResource Include="Assets\dia4.jpg" />
+    <AvaloniaResource Include="Assets\dia5.jpg" />
+    <AvaloniaResource Include="Assets\dia6.jpg" />
+    <AvaloniaResource Include="Assets\dia7.jpg" />
+    <AvaloniaResource Include="Assets\dia8.jpg" />
+    <AvaloniaResource Include="Assets\dia9.jpg" />
+    <AvaloniaResource Include="Assets\eight.png" />
+    <AvaloniaResource Include="Assets\five.png" />
+    <AvaloniaResource Include="Assets\fondo.jpg" />
+    <AvaloniaResource Include="Assets\four.png" />
+    <AvaloniaResource Include="Assets\iniciar_juego.png" />
+    <AvaloniaResource Include="Assets\lechuga.png" />
+    <AvaloniaResource Include="Assets\lechuga_semilla_rareza_1.png" />
+    <AvaloniaResource Include="Assets\logojuego.jpg" />
+    <AvaloniaResource Include="Assets\logojuego.png" />
+    <AvaloniaResource Include="Assets\logo_tienda.png" />
+    <AvaloniaResource Include="Assets\moneda.png" />
+    <AvaloniaResource Include="Assets\nextday.jpg" />
+    <AvaloniaResource Include="Assets\nextday.png" />
+    <AvaloniaResource Include="Assets\nine.png" />
+    <AvaloniaResource Include="Assets\one.png" />
+    <AvaloniaResource Include="Assets\records.png" />
+    <AvaloniaResource Include="Assets\reload.png" />
+    <AvaloniaResource Include="Assets\SelectSeed.png" />
+    <AvaloniaResource Include="Assets\semillalechuga.jpg" />
+    <AvaloniaResource Include="Assets\semillatomate.jpg" />
+    <AvaloniaResource Include="Assets\semilla_lechugas.png" />
+    <AvaloniaResource Include="Assets\semilla_tomates.png" />
+    <AvaloniaResource Include="Assets\semilla_zanahorias.png" />
+    <AvaloniaResource Include="Assets\seven.png" />
+    <AvaloniaResource Include="Assets\six.png" />
+    <AvaloniaResource Include="Assets\texto_agua.png" />
+    <AvaloniaResource Include="Assets\texto_lechuga.png" />
+    <AvaloniaResource Include="Assets\texto_tomate.png" />
+    <AvaloniaResource Include="Assets\texto_zanahoria.png" />
+    <AvaloniaResource Include="Assets\three.png" />
+    <AvaloniaResource Include="Assets\tienda.jpg" />
+    <AvaloniaResource Include="Assets\tienda.png" />
+    <AvaloniaResource Include="Assets\tomate.png" />
+    <AvaloniaResource Include="Assets\tomate_semilla.png" />
+    <AvaloniaResource Include="Assets\tomate_semilla_rareza_1.png" />
+    <AvaloniaResource Include="Assets\two.png" />
+    <AvaloniaResource Include="Assets\water.png" />
+    <AvaloniaResource Include="Assets\zanahoria.png" />
+    <AvaloniaResource Include="Assets\zanahoria_semilla_rareza_1.png" />
+  </ItemGroup>
+
+<ItemGroup>
+    <Page Include="TiendaControl.xaml">
+        <Generator>MSBuild:Compile</Generator>
+    </Page>
+</ItemGroup>
+
+	<ItemGroup>
+		<Page Include="GameScreen.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</Page>
+	</ItemGroup>
+
+<ItemGroup>
+  <Compile Update="MainWindow.axaml.cs">
+    <DependentUpon>MainWindow.axaml</DependentUpon>
+  </Compile>
+	
+	
+	
+</ItemGroup>
+	
+	
+	    
+</Project>

@@ -1,0 +1,66 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			xmlns:local="clr-namespace:ChillValley"
+			x:Class="ChillValley.MainWindow"
+			Width="1000" Height="800" Title="ChillValley"
+			Background="#EAD8C9">
+	
+	<Grid>
+		<Grid ColumnDefinitions="1*, 20*, 1*"
+			  RowDefinitions="1*, 2*">
+		
+			<Image Source="avares://ChillValley/Assets/logojuego.png"
+					   Width="" Height=""
+					   Grid.Column="1"
+					   Grid.Row="0"
+					   VerticalAlignment="Center"
+					   Margin="0, 0, 0, 0"/>
+
+
+			<Grid ColumnDefinitions="1*, 1*, 1*"
+				  RowDefinitions="1* 1*, 1*"
+				  Grid.Column="1"
+				  Grid.Row="1">
+			
+		
+				<Button HorizontalAlignment="Center"
+						VerticalAlignment="Top"
+						Click="IniciarJuego"
+						Grid.Row="1"
+						Width=""
+						Grid.Column="1"
+						Background="Transparent">
+
+					<Image Source="avares://ChillValley/Assets/iniciar_juego.png"
+						   Width=""
+						   HorizontalAlignment="Center" 
+						   Margin=""/>
+				</Button>
+
+				<Button HorizontalAlignment="Center"
+						VerticalAlignment="Top"
+						Width=""
+						Grid.Column="1"
+						Grid.Row="2"
+						Background="Transparent"
+						Click="BtnRecords_Click">
+
+					<Image Source="avares://ChillValley/Assets/records.png"
+						   Width=""
+						   HorizontalAlignment="Center"
+						   Margin=""/>
+				</Button>
+			</Grid>
+		
+
+		</Grid>
+
+		<local:TiendaControl x:Name="Tienda" IsVisible="False" ZIndex="1" Background="#EAD8C9"/>
+		<local:GameScreen x:Name="Gameplay" IsVisible="False" ZIndex="1" Background="#EAD8C9"/>
+		<local:Login x:Name="Login" IsVisible="False" ZIndex="1" Background="#EAD8C9"/>
+		<local:Records x:Name="VentanaRecords" IsVisible="False" ZIndex="1" Background="#EAD8C9"/>
+
+	</Grid>
+
+</UserControl>
+

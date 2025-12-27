@@ -1,0 +1,212 @@
+<UserControl xmlns="https://github.com/avaloniaui" 
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:local="clr-namespace:ChillValley"
+			 x:Class="ChillValley.TiendaControl"
+			 Background="#EAD8C9">
+	
+	<!-- El * dentro de las definiciones, quiere decir la proporción que 
+		usarán es la misma. La cantidad de números que ponga será el número
+		de columnas y filas que se dividirán en la pantalla.-->
+
+	<Grid>
+		<Grid ColumnDefinitions=""
+			  RowDefinitions="1*, 2*, 1*"
+			  Margin="0,0,0,0" 
+			  VerticalAlignment=""
+			  Background="#EAD8C9">
+
+			<Grid ColumnDefinitions="1*"
+				  Margin="0,0,0,0"
+				  Grid.Column="1"
+				  Grid.Row="1"
+				  VerticalAlignment="Center"
+				  HorizontalAlignment="Center">
+
+				<!--Grid para ordenar en una matriz de 3x3 la tienda, con la imagen de su semilla, nombre
+						y su precio, el cual al ser presionado, comprará la semilla.-->
+			
+				<UniformGrid Grid.Column=""  Rows="4" Columns="3"
+							 Margin="0, 0, 0, 0"
+							 HorizontalAlignment="Center" 
+							 VerticalAlignment="Center">
+				<!--Primera fila-->
+				
+					<!--Icono de semilla de tomate-->
+					<Image Source="avares://ChillValley/Assets/tomate_semilla_rareza_1.png"
+						   Width="50" 
+						   Height="100"
+						   Margin="0, 0, 0, 0"
+						   HorizontalAlignment="Center"
+						   IsVisible="True"
+						   />
+
+					<!--El nombre de la semilla-->
+					<Image Source="avares://ChillValley/Assets/texto_tomate.png" 
+						   HorizontalAlignment="Center"
+						   Width="800" Height="50"/>
+
+					<!--Botón para comprar semillas.-->
+					<Button x:Name="bComprarT"
+							Background="Transparent"
+							Margin="30, 0, 0, 0"
+							HorizontalAlignment="Center"
+							Click="ComprarT">
+					
+						<!--Grid para poder poner los precios junto al icono del oro.-->
+						<UniformGrid Grid.Column=""  Rows="1" Columns="3"
+									 Margin="0, 0, 0, 0"
+									 HorizontalAlignment=""
+									 VerticalAlignment="Center"
+									 >
+
+							<Image Source="avares://ChillValley/Assets/moneda.png" Width="25" Height="50"/>
+							<Image Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50"/>
+							<Image Source="avares://ChillValley/Assets/one.png" Width="25" Height="50"/>
+						</UniformGrid>
+					</Button>
+
+				<!--Segunda fila-->
+				
+					<!--Icono de semilla de zanahoria-->
+					<Image Source="avares://ChillValley/Assets/zanahoria_semilla_rareza_1.png"
+						   Width="50"
+						   Height="100"
+						   Margin="0, 0, 0, 0"
+						   HorizontalAlignment="Center"/>
+				
+					<!--El nombre de la semilla-->
+					<Image Source="avares://ChillValley/Assets/texto_zanahoria.png"
+						   HorizontalAlignment="Center"
+						   Width="800" Height="50"/>
+
+				
+					<!--Botón para comprar semillas.-->
+					<Button x:Name="bComprarZ"
+							Background="Transparent"
+							Margin="30, 0, 0, 0"
+							HorizontalAlignment="Center"
+							Click="ComprarZ">
+					
+						<!--Grid para poder poner los precios junto al icono del oro.-->
+						<UniformGrid Grid.Column=""  Rows="1" Columns="3"
+										 Margin="0, 0, 0, 0"
+										 HorizontalAlignment=""
+										 VerticalAlignment="Center">
+							
+							<Image Source="avares://ChillValley/Assets/moneda.png" Width="25" Height="50"/>
+							<Image Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50"/>
+							<Image Source="avares://ChillValley/Assets/two.png" Width="25" Height="50"/>
+						
+						</UniformGrid>
+					</Button>
+
+
+				<!--Tercera fila-->
+
+					<!--Icono de semilla de lechuga-->
+					<Image Source="avares://ChillValley/Assets/lechuga_semilla_rareza_1.png"
+						   Width="50"
+						   Height="100"
+						   Margin="0, 0, 0, 0"
+						   HorizontalAlignment="Center"/>
+				
+					<!--El nombre de la semilla-->
+					<Image Source="avares://ChillValley/Assets/texto_lechuga.png"
+						   HorizontalAlignment="Center"
+						   Width="800" Height="50"/>
+
+					<!--Botón para comprar semillas.-->
+					<Button x:Name="bComprarL"
+							Background="Transparent"
+							Margin="30, 0, 0, 0"
+							HorizontalAlignment="Center"
+							Click="ComprarL">
+					
+						<!--Grid para poder poner los precios junto al icono del oro.-->
+						<UniformGrid Grid.Column=""  Rows="1" Columns="3"
+									 Margin="0, 0, 0, 0"
+									 HorizontalAlignment=""
+									 VerticalAlignment="Center">
+
+							<Image Source="avares://ChillValley/Assets/moneda.png" Width="25" Height="" IsVisible="True"/>
+							<Image Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50" IsVisible="True"/>
+							<Image Source="avares://ChillValley/Assets/three.png" Width="25" Height="50" IsVisible="True"/>
+						
+						</UniformGrid>
+					</Button>
+
+					<!--Icono de semilla de lechuga-->
+					<Image Source="avares://ChillValley/Assets/water.png"
+						   Width="40"
+						   Height="100"
+						   Margin="0, 0, 0, 0"
+						   HorizontalAlignment="Center"/>
+
+					<!--El nombre de la semilla-->
+					<Image Source="avares://ChillValley/Assets/texto_agua.png"
+						   HorizontalAlignment="Center"
+						   Width="800" Height="50"/>
+
+					<!--Botón para comprar semillas.-->
+					<Button x:Name="bComprarA"
+							Background="Transparent"
+							Margin="30, 0, 0, 0"
+							HorizontalAlignment="Center"
+							Click="ComprarA">
+
+						<!--Grid para poder poner los precios junto al icono del oro.-->
+						<UniformGrid Grid.Column=""  Rows="1" Columns="3"
+									 Margin="0, 0, 0, 0"
+									 HorizontalAlignment=""
+									 VerticalAlignment="Center">
+
+							<Image Source="avares://ChillValley/Assets/moneda.png" Width="25" Height="" IsVisible="True"/>
+							<Image Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50" IsVisible="True"/>
+							<Image Source="avares://ChillValley/Assets/five.png" Width="25" Height="50" IsVisible="True"/>
+
+						</UniformGrid>
+					</Button>
+
+
+				</UniformGrid>
+
+			</Grid>
+
+			<!--Texto de la tienda.-->
+			<Image Source="avares://ChillValley/Assets/logo_tienda.png"
+				   Width="350"
+				   Grid.Column="1"
+				   Height="" 
+				   VerticalAlignment="Top" 
+				   Margin="10"/>
+
+			<!--Botón para regresar-->
+			<Button Name="bAtras"
+					Grid.Column="0"
+					Grid.Row="4"
+					Click="CerrarTienda"
+					Background="Transparent"
+					HorizontalAlignment="Left"
+					Margin="0,0,0,0">
+
+				<!--Imagen del botón-->
+				<Image Source="avares://ChillValley/Assets/back.png" Width="200" Height=""/>
+			
+			</Button>
+
+			<!--Grid para poder poner los precios junto al icono del oro.-->
+			<UniformGrid Grid.Column=""  Rows="1" Columns="4"
+						 Grid.Row="4"
+						 Margin="0, 0, 0, 0"
+						 HorizontalAlignment="Center"
+						 VerticalAlignment="Center">
+
+				<Image Source="avares://ChillValley/Assets/moneda.png" Width="25" Height="50"/>
+				<Image x:Name="imgMonedaTiendaSlot1" Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50"/>
+				<Image x:Name="imgMonedaTiendaSlot2" Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50"/>
+				<Image x:Name="imgMonedaTiendaSlot3" Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50" IsVisible="False"/>
+
+			</UniformGrid>
+		</Grid>
+	</Grid>
+</UserControl>

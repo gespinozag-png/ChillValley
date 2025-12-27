@@ -1,0 +1,252 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:local="clr-namespace:ChillValley"
+		     x:Class="ChillValley.GameScreen"
+		     Background="#EAD8C9">
+
+	<Grid>
+		
+		<Image Source="avares://ChillValley/Assets/logojuego.png" Width="350" Height="" VerticalAlignment="Top" Margin="10"/>
+		<Grid ColumnDefinitions="1*, 1*" Margin="0,130,0,0" VerticalAlignment="Center">
+
+
+			<Image Source="avares://ChillValley/Assets/bordecultivos.jpg"
+				   IsHitTestVisible="False" 
+				   Width="380" Height="" VerticalAlignment="Center" Margin="0,4,0,0"/>
+			<!-- Slots de cultivo -->
+			<UniformGrid Grid.Column="0"  Rows="3" Columns="4" Margin="0,0,0,0" HorizontalAlignment="Center" VerticalAlignment="Center">
+				<!-- Doce espacios para los cultivos -->
+				<Button Name="Slot1" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="1">
+					<Grid IsHitTestVisible="False"
+						  Background="Transparent">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80" IsHitTestVisible="False"/>
+						<Image x:Name="zanahoria1" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida1" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate1" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido1" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga1" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida1" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot2" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="2">
+					<Grid IsHitTestVisible="False"
+						  Background="Transparent">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80" IsHitTestVisible="False"/>
+						<Image x:Name="zanahoria2" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida2" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate2" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido2" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga2" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida2" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot3" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="3">
+					<Grid IsHitTestVisible="False"
+						  Background="Transparent">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80" IsHitTestVisible="False"/>
+						<Image x:Name="zanahoria3" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida3" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate3" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido3" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga3" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida3" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot4" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="4">
+					<Grid IsHitTestVisible="False"
+						  Background="Transparent">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80" IsHitTestVisible="False"/>
+						<Image x:Name="zanahoria4" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida4" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate4" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido4" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga4" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida4" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot5" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="5">
+					<Grid IsHitTestVisible="False"
+						  Background="Transparent"> 
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80" IsHitTestVisible="False"/>
+						<Image x:Name="zanahoria5" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida5" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate5" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido5" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga5" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida5" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot6" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="6">
+					<Grid IsHitTestVisible="False"
+						  Background="Transparent">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80" IsHitTestVisible="False"/>
+						<Image x:Name="zanahoria6" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida6" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate6" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido6" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga6" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida6" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot7" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="7">
+					<Grid IsHitTestVisible="False">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80"/>
+						<Image x:Name="zanahoria7" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida7" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate7" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido7" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga7" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida7" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot8" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="8">
+					<Grid IsHitTestVisible="False">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80"/>
+						<Image x:Name="zanahoria8" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida8" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate8" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido8" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga8" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida8" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot9" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="9">
+					<Grid IsHitTestVisible="False">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80"/>
+						<Image x:Name="zanahoria9" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida9" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate9" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido9" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga9" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida9" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot10" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="10">
+					<Grid IsHitTestVisible="False">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80"/>
+						<Image x:Name="zanahoria10" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida10" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate10" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido10" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga10" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida10" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot11" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="11">
+					<Grid IsHitTestVisible="False">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80"/>
+						<Image x:Name="zanahoria11" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida11" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate11" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido11" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga11" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida11" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+				<Button Name="Slot12" Width="80" Height="80"
+						Click="AbrirInventario"
+						Tag="12">
+					<Grid IsHitTestVisible="False">
+						<Image Source="avares://ChillValley/Assets/cultivo1.jpg" Width="80" Height="80"/>
+						<Image x:Name="zanahoria12" Source="avares://ChillValley/Assets/semilla_zanahorias.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="zanahoria_crecida12" Source="avares://ChillValley/Assets/zanahoria.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="tomate12" Source="avares://ChillValley/Assets/semilla_tomates.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="tomate_crecido12" Source="avares://ChillValley/Assets/tomate.png" Width="80" Height="80" IsVisible="False" IsHitTestVisible="False"/>
+						<Image x:Name="lechuga12" Source="avares://ChillValley/Assets/semilla_lechugas.png" Width="80" Height="80" IsVisible="False"/>
+						<Image x:Name="lechuga_crecida12" Source="avares://ChillValley/Assets/lechuga.png" Width="80" Height="80" IsVisible="False"/>
+					</Grid>
+				</Button>
+
+			
+
+			</UniformGrid>
+
+			<!-- Sistema de días -->
+			<StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="10">
+				<TextBlock Name="DiaActualText" HorizontalAlignment="Center" Margin="10"/>
+
+				<Image Name="imgDia"  Source="avares://ChillValley/Assets/dia1.jpg" Width="250" Height=""/>
+
+
+				<Button Background="Transparent" Name="bTienda" Click="AbrirTienda" HorizontalAlignment="Center">
+					<Image Source="avares://ChillValley/Assets/tienda.png" Width="256" Height=""/>
+				</Button>
+
+
+
+				<Button Background="Transparent" Name="bNextDay" HorizontalAlignment="Center" Click="AvanzarDia">
+					<Image Source="avares://ChillValley/Assets/nextday.png" Width="256" Height=""/>
+				</Button>
+
+
+				<Grid ColumnDefinitions="1*, 1*" Margin="0,0,0,0"
+					  VerticalAlignment="Stretch"
+					  HorizontalAlignment="Stretch">
+
+					<UniformGrid Grid.Column="0"  Rows="1" Columns="5" Margin="40, 0, 0, 0" HorizontalAlignment="Center" VerticalAlignment="Center">
+
+						<Image Source="avares://ChillValley/Assets/moneda.png" Width="25" Height="" IsVisible="False"/>
+						<Image Source="avares://ChillValley/Assets/moneda.png" Width="25" Height="" IsVisible="True"/>
+						<Image x:Name="imgMonedaSlot1" Source="avares://ChillValley/Assets/one.png" Width="25" Height="50" IsVisible="True"/>
+						<Image x:Name="imgMonedaSlot2" Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50" IsVisible="True"/>
+						<Image x:Name="imgMonedaSlot3" Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50" IsVisible="False"/>
+						
+					</UniformGrid>
+
+					<UniformGrid Grid.Column="1"  Rows="1" Columns="5" Margin="0, 0, 40, 0" HorizontalAlignment="Center" VerticalAlignment="Center">
+
+						<Image Source="avares://ChillValley/Assets/water.png" Width="25" Height="" IsVisible="False"/>
+						<Image Source="avares://ChillValley/Assets/water.png" Width="25" Height="" IsVisible="True"/>
+						<Image x:Name="imgWaterSlot1" Source="avares://ChillValley/Assets/cero.png" Width="25" Height="50" IsVisible="True"/>
+						<Image x:Name="imgWaterSlot2" Source="avares://ChillValley/Assets/five.png" Width="25" Height="50" IsVisible="True"/>
+						<Image x:Name="imgWaterSlot3" Source="avares://ChillValley/Assets/five.png" Width="25" Height="50" IsVisible="False"/>
+
+
+
+					</UniformGrid>
+
+				</Grid>
+
+			</StackPanel>
+		</Grid>
+
+
+		<local:TiendaControl x:Name="Tienda" IsVisible="False"/>
+		<local:InventarioControl x:Name="Inventario" IsVisible="False"/>
+		
+		
+	</Grid>
+</UserControl>
